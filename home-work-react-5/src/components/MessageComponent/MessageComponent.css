@@ -1,0 +1,13 @@
+.message {
+  margin: 0;
+  padding: 14px 20px;
+  font-size: 15px;
+  text-align: center;
+  color: #fff;
+  background-color: var(--color-accent);
+}
+
+.message--loading {
+  color: var(--color-dark);
+  background-color: var(--color-light);
+}

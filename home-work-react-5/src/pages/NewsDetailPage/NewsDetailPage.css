@@ -1,0 +1,43 @@
+.article {
+  max-width: 760px;
+}
+
+.article__back {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: var(--color-gray);
+  text-decoration: none;
+}
+
+.article__back:hover {
+  color: var(--color-dark);
+}
+
+.article__title {
+  margin: 0 0 12px;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.article__date {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.article__image {
+  height: 380px;
+  margin-bottom: 24px;
+}
+
+.article__other {
+  background-color: var(--color-cream);
+}
+
+.article__other-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
