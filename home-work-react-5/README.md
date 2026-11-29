@@ -1,87 +1,94 @@
-# Imaji Coffee — хуки React 19: use, useActionState, useFormStatus, useOptimistic
+# Imaji Coffee — роутинг у React
 
-Інтернет-магазин кав'ярні на React + Vite: меню з фільтрами, кошик і оформлення замовлення.
+Сайт кав'ярні на React + Vite за макетом Imaji Coffee UI Kit: головна сторінка, меню з фільтрами й кошиком, новини, події та сторінки окремих товарів і новин.
 
-Проєкт продовжує попередню домашню роботу (контрольовані та неконтрольовані компоненти, `useEffect`). У цій версії додано нові хуки React 19.
+Проєкт продовжує попередні домашні роботи. У цій версії додано **роутинг (React Router)** і нову **структуру папок**.
 
+## Що зроблено в цій домашній роботі
 
-## Що нового в цій домашній роботі
+### Роутинг (React Router)
 
-### 1. Хук `use()` + `Suspense` — головне завдання
+- `BrowserRouter` у `main.jsx`, усі роути в `App.jsx` через `Routes` / `Route`.
+- **Спільний Layout** з `<Outlet />`: шапка й футер «Our Location» однакові на всіх сторінках.
+- **NavLink** у шапці: активна сторінка підсвічується.
+- **Link** для переходів між сторінками (картки товарів і новин, кнопки «Back to menu» тощо).
+- **Динамічні роути з `useParams`**: `/menu/:id` і `/news/:id`.
+- Сторінка **404** для неіснуючих адрес.
 
-Над меню показується «пропозиція дня», яка нібито приходить із сервера.
+| Адреса | Сторінка |
+|---|---|
+| `/` | Головна |
+| `/story` | Історія кав'ярні |
+| `/menu` | Меню з пошуком, фільтрами, сортуванням і Load More |
+| `/menu/:id` | Сторінка товару + «You May Also Like» |
+| `/space` | Простори для роботи |
+| `/community` | Події: майбутні та завершені |
+| `/news` | Список новин |
+| `/news/:id` | Сторінка новини + «Other News» |
+| `/cart` | Кошик з оформленням замовлення |
+| `*` | 404 |
 
-- `src/api/fetchMessage.js` — функція повертає **Promise із затримкою** 1,5 с. З імовірністю 30 % Promise завершується помилкою, щоб можна було перевірити її обробку.
-- `src/components/MessageComponent.jsx` — компонент отримує Promise **через props** і дістає з нього текст хуком `use()`.
-- `src/App.jsx` — компонент обгорнуто в `<Suspense>`. Поки Promise виконується, показується fallback «Loading today's special...».
-- **Обробка помилок** — через `.catch` на Promise (без `try/catch` навколо `use()`). Якщо сталася помилка, показується запасний текст.
+### Структура компонентів
 
-```jsx
-const messagePromise = fetchMessage().catch(() => {
-  return 'No special offer today. Come back tomorrow!'
-})
-
-<Suspense fallback={<p>Loading today's special...</p>}>
-  <MessageComponent messagePromise={messagePromise} />
-</Suspense>
-```
-
-Promise створюється **поза компонентом** `App`, щоб запит не повторювався при кожному рендері.
-
-### 2. `useActionState` — форма підписки
-
-`UncontrolledSubscribeForm.jsx` — форма «Get 20% Off». Функція `subscribe(previousState, formData)` перевіряє email, імітує запит і повертає `{ success, message }`. Під час відправки кнопка показує «Sending...» (`isPending`).
-
-### 3. `useFormStatus` — кнопка відправки
-
-`SubmitButton.jsx` сама визначає, чи відправляється форма, в якій вона знаходиться (`pending`). Використовується:
-
-- у картці товару — «Add to cart» → «Adding...»;
-- у формі замовлення — «Confirm order» → «Sending order...».
-
-### 4. `useOptimistic` — лічильник кошика
-
-Після натискання «Add to cart» лічильник у шапці збільшується **одразу**, а справжній кошик оновлюється після імітації відповіді сервера (0,8 с).
-
-## Що було в проєкті раніше
-
-- **Контрольовані компоненти** (`useState`): `ControlledFilters` (пошук, категорія, сортування, «Only sale») та `ControlledCheckoutForm` (ім'я, телефон, адреса).
-- **Неконтрольований компонент**: `UncontrolledSubscribeForm` (значення поля не зберігається у стані).
-- **`useEffect`**: завантаження меню з `public/products.json` (стани завантаження / помилки), збереження кошика в `localStorage`, таймер повідомлення, закриття модалки клавішею Escape (з функцією очищення).
-- **`children`**: компонент `Modal`.
-- Кошик: зміна кількості, видалення, очищення, оформлення замовлення.
-
-## Структура
+Кожен компонент і кожна сторінка лежать в окремій папці разом зі своїми стилями:
 
 ```
 src/
-├── api/
-│   ├── delay.js              # імітація затримки сервера
-│   └── fetchMessage.js       # Promise для use()
 ├── components/
-│   ├── MessageComponent.jsx  # use()
-│   ├── SubmitButton.jsx      # useFormStatus
-│   ├── UncontrolledSubscribeForm.jsx  # useActionState
-│   ├── ControlledCheckoutForm.jsx
-│   ├── ControlledFilters.jsx
-│   ├── Menu.jsx
-│   ├── ProductCard.jsx
-│   ├── CartPage.jsx
-│   ├── CartItem.jsx
-│   ├── Header.jsx
-│   ├── Modal.jsx
-│   └── Button.jsx
-├── App.jsx                   # useOptimistic, Suspense, useEffect
+│   ├── Button/
+│   │   ├── Button.jsx
+│   │   └── Button.css
+│   ├── Header/
+│   ├── Footer/
+│   ├── Layout/
+│   ├── ProductCard/
+│   ├── NewsCard/
+│   ├── CartItem/
+│   ├── ControlledFilters/
+│   ├── ControlledCheckoutForm/
+│   ├── UncontrolledSubscribeForm/
+│   ├── MessageComponent/
+│   ├── Modal/
+│   └── SubmitButton/
+├── pages/
+│   ├── HomePage/
+│   ├── StoryPage/
+│   ├── MenuPage/
+│   ├── ProductPage/
+│   ├── SpacePage/
+│   ├── EventsPage/
+│   ├── NewsPage/
+│   ├── NewsDetailPage/
+│   ├── CartPage/
+│   └── NotFoundPage/
+├── api/
+├── App.jsx
 ├── main.jsx
-└── index.css                 # спільні кольори та шрифт (CSS-змінні)
+└── index.css
 public/
-└── products.json             # дані меню
+├── products.json
+└── news.json
 ```
 
-Кожен компонент має власний `.css`-файл.
+- `components/` — частини, що повторюються на різних сторінках.
+- `pages/` — сторінки, кожна прив'язана до свого роуту.
+- `index.css` — глобальні стилі та CSS-змінні (кольори, шрифт).
+
+### Завантаження даних і життєвий цикл
+
+- Дані (`products.json`, `news.json`) завантажуються через `fetch` у `useEffect` з async/await, зі станами завантаження («Loading...»), успіху та помилки.
+- `useEffect` з `[]` — при монтуванні, з `[cart]` / `[id]` — при оновленні, функція очищення — при розмонтуванні (модальне вікно, таймер).
+
+## Що було в проєкті раніше
+
+- Контрольовані та неконтрольовані форми.
+- Хуки React 19: `use()` + `Suspense`, `useActionState`, `useFormStatus`, `useOptimistic`.
+- Кошик зі збереженням у `localStorage` та оформленням замовлення.
+
 
 ## Технології
 
 - React 19
+- React Router
 - Vite
-- CSS (без бібліотек)
+- CSS
