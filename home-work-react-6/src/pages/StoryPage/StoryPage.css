@@ -1,0 +1,31 @@
+.story__columns {
+  display: flex;
+  gap: 40px;
+}
+
+.story__gallery {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.story__gallery div {
+  height: 280px;
+}
+
+.story__together {
+  background-color: var(--color-cream);
+}
+
+.story__together-inner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.story__together-image {
+  flex-shrink: 0;
+  width: 400px;
+  height: 300px;
+}
