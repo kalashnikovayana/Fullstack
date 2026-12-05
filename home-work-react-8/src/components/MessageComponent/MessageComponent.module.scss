@@ -1,0 +1,15 @@
+@use '../../styles/variables' as *;
+
+.message {
+  margin: 0;
+  padding: 14px 20px;
+  font-size: 15px;
+  text-align: center;
+  color: $white;
+  background-color: var(--color-accent);
+}
+
+.loading {
+  color: var(--color-text);
+  background-color: var(--color-light);
+}

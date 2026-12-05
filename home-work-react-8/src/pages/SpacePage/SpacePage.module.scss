@@ -1,0 +1,33 @@
+@use '../../styles/variables' as *;
+
+.text {
+  max-width: 420px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.space {
+  position: relative;
+}
+
+.image {
+  height: 260px;
+}
+
+.label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 6px 10px;
+  background-color: var(--color-bg);
+}
+
+.name {
+  @include small-caps(11px);
+  margin: 0;
+}

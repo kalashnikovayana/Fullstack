@@ -1,0 +1,35 @@
+@use '../../styles/variables' as *;
+
+.intro {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.introText {
+  max-width: 360px;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.image {
+  height: 200px;
+  margin-bottom: 10px;
+}
+
+.title {
+  @include small-caps(13px);
+  margin: 0 0 4px;
+}
+
+.closed .image {
+  opacity: 0.6;
+}
+
+.closedTitle {
+  margin-top: 60px;
+}

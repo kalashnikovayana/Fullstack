@@ -1,0 +1,15 @@
+@use '../../styles/variables' as *;
+
+.list {
+  @include products-grid;
+}
+
+.skeleton {
+  height: 360px;
+  background-color: var(--color-light);
+}
+
+.more {
+  margin-top: 40px;
+  text-align: center;
+}

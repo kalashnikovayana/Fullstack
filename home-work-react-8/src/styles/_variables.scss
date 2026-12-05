@@ -1,0 +1,41 @@
+$font-main: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+$container-width: 1000px;
+$container-padding: 20px;
+
+$white: #fff;
+$coffee-dark: #2b1a12;
+$footer-bg: #151515;
+
+@mixin container {
+  max-width: $container-width;
+  margin: 0 auto;
+  padding-left: $container-padding;
+  padding-right: $container-padding;
+}
+
+@mixin reset-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@mixin small-caps($size: 12px) {
+  font-size: $size;
+  text-transform: uppercase;
+}
+
+@mixin products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+@mixin badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  text-transform: uppercase;
+  color: $white;
+  background-color: var(--color-accent);
+}

@@ -1,0 +1,54 @@
+@use '../../styles/variables' as *;
+
+.subscribe {
+  margin-top: 60px;
+  padding: 40px 20px;
+  text-align: center;
+  color: $white;
+  background-color: var(--color-dark);
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.text {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: #c9b8a6;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+
+  button {
+    color: $coffee-dark;
+    background-color: $white;
+    border-color: $white;
+  }
+}
+
+.input {
+  width: 260px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: $coffee-dark;
+  background-color: $white;
+  border: none;
+}
+
+.success {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: #c9b8a6;
+}
+
+.error {
+  margin: 20px 0 0;
+  font-size: 14px;
+  color: #ff8a73;
+}
