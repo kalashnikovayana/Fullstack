@@ -1,0 +1,28 @@
+.news__title,
+.news__subtitle {
+  text-align: center;
+}
+
+.news__main {
+  display: block;
+  margin: 32px 0 16px;
+  padding: 24px;
+  color: inherit;
+  text-decoration: none;
+  background-color: var(--color-cream);
+}
+
+.news__main-image {
+  height: 320px;
+  margin-bottom: 16px;
+}
+
+.news__main-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.news__main:hover .news__main-title {
+  text-decoration: underline;
+}

@@ -1,0 +1,16 @@
+.checkout {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkout__title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.checkout__total {
+  margin: 0;
+  font-size: 16px;
+}

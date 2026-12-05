@@ -1,0 +1,32 @@
+.space__text {
+  max-width: 420px;
+}
+
+.space__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.space {
+  position: relative;
+}
+
+.space__image {
+  height: 260px;
+}
+
+.space__label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 6px 10px;
+  background-color: #fff;
+}
+
+.space__name {
+  margin: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+}

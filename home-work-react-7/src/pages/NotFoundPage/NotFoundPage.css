@@ -1,0 +1,15 @@
+.not-found {
+  text-align: center;
+}
+
+.not-found__code {
+  margin: 0;
+  font-size: 96px;
+  font-weight: 400;
+  color: var(--color-accent);
+}
+
+.not-found__text {
+  margin: 0 0 32px;
+  font-size: 18px;
+}

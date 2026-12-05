@@ -1,0 +1,34 @@
+.events__intro {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.events__intro-text {
+  max-width: 360px;
+}
+
+.events__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.event__image {
+  height: 200px;
+  margin-bottom: 10px;
+}
+
+.event__title {
+  margin: 0 0 4px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.event--closed .event__image {
+  opacity: 0.6;
+}
+
+.events__closed-title {
+  margin-top: 60px;
+}

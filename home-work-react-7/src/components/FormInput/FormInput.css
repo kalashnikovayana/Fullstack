@@ -1,0 +1,24 @@
+.form-input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.form-input__field {
+  padding: 10px 12px;
+  font-size: 14px;
+  text-transform: none;
+  border: 1px solid var(--color-beige);
+}
+
+.form-input__field--error {
+  border-color: var(--color-accent);
+}
+
+.form-input__error {
+  font-size: 12px;
+  text-transform: none;
+  color: var(--color-accent);
+}
