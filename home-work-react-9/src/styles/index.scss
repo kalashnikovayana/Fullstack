@@ -1,0 +1,96 @@
+@use './variables' as *;
+
+:root {
+  --color-bg: #{$white};
+  --color-text: #{$coffee-dark};
+  --color-text-muted: #555;
+  --color-gray: #888;
+  --color-accent: #d9442b;
+  --color-beige: #c9b8a6;
+  --color-light: #f5efe9;
+  --color-cream: #f9f5ef;
+  --color-brown: #a07a55;
+  --color-dark: #{$coffee-dark};
+}
+
+[data-theme='dark'] {
+  --color-bg: #17110d;
+  --color-text: #f5efe9;
+  --color-text-muted: #c9b8a6;
+  --color-gray: #a89888;
+  --color-accent: #ef6a50;
+  --color-beige: #4a3b30;
+  --color-light: #261c16;
+  --color-cream: #201812;
+  --color-brown: #b08b66;
+  --color-dark: #3a281d;
+}
+
+body {
+  margin: 0;
+  font-family: $font-main;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.container {
+  @include container;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.page-title {
+  margin: 0 0 32px;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.section-title {
+  margin: 0 0 24px;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.text {
+  margin: 0 0 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.info {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--color-gray);
+}
+
+.meta {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-gray);
+}
+
+.image-placeholder {
+  background-color: var(--color-beige);
+}
+
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 14px 20px;
+  font-size: 14px;
+  color: $white;
+  background-color: var(--color-dark);
+}

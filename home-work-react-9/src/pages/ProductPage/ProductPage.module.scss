@@ -1,0 +1,81 @@
+@use '../../styles/variables' as *;
+
+.back {
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: var(--color-gray);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--color-text);
+  }
+}
+
+.content {
+  display: flex;
+  gap: 40px;
+}
+
+.image {
+  position: relative;
+  flex-shrink: 0;
+  width: 400px;
+  height: 400px;
+  background-color: var(--color-beige);
+}
+
+.badge {
+  @include badge;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.badgeDark {
+  background-color: var(--color-dark);
+}
+
+.title {
+  @include small-caps(36px);
+  margin: 0 0 8px;
+  font-weight: 400;
+}
+
+.category {
+  margin: 0 0 24px;
+  font-size: 14px;
+  color: var(--color-gray);
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.price {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.oldPrice {
+  margin: 0;
+  font-size: 16px;
+  color: var(--color-accent);
+  text-decoration: line-through;
+}
+
+.description {
+  margin: 24px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.more {
+  background-color: var(--color-cream);
+}
+
+.moreList {
+  @include products-grid;
+}

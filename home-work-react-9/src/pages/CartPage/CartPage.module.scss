@@ -1,0 +1,38 @@
+@use '../../styles/variables' as *;
+
+.cart {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.items {
+  flex-grow: 1;
+}
+
+.empty {
+  padding: 40px;
+  text-align: center;
+  background-color: var(--color-light);
+}
+
+.summary {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  background-color: var(--color-light);
+}
+
+.summaryTitle {
+  @include small-caps(14px);
+  margin: 0;
+  font-weight: 400;
+}
+
+.total {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 600;
+}
