@@ -1,0 +1,67 @@
+@use '../../styles/variables' as *;
+
+.link {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover .title {
+    text-decoration: underline;
+  }
+}
+
+.image {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 12px;
+  background-color: var(--color-beige);
+}
+
+.badge {
+  @include badge;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+
+.badgeDark {
+  background-color: var(--color-dark);
+}
+
+.title {
+  @include small-caps(14px);
+  margin: 0 0 4px;
+}
+
+.description {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: var(--color-gray);
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.price {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.oldPrice {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-accent);
+  text-decoration: line-through;
+}
+
+.promo {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--color-gray);
+}
+
+.button {
+  margin-top: 12px;
+}

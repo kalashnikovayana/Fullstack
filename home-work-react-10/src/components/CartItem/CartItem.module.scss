@@ -1,0 +1,36 @@
+@use '../../styles/variables' as *;
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-beige);
+}
+
+.image {
+  width: 72px;
+  height: 72px;
+  background-color: var(--color-beige);
+}
+
+.info {
+  flex-grow: 1;
+}
+
+.title {
+  @include small-caps(14px);
+  margin: 0 0 4px;
+}
+
+.price {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-gray);
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

@@ -1,0 +1,58 @@
+@use '../../styles/variables' as *;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field {
+  @include small-caps;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.select {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-beige);
+}
+
+.selectError {
+  border-color: var(--color-accent);
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.error {
+  font-size: 12px;
+  text-transform: none;
+  color: var(--color-accent);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.success {
+  margin: 0;
+  padding: 14px 16px;
+  font-size: 14px;
+  color: $white;
+  background-color: var(--color-brown);
+}
