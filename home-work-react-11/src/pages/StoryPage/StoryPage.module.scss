@@ -1,0 +1,31 @@
+.columns {
+  display: flex;
+  gap: 40px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+  margin-top: 24px;
+
+  div {
+    height: 280px;
+  }
+}
+
+.together {
+  background-color: var(--color-cream);
+}
+
+.togetherInner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.togetherImage {
+  flex-shrink: 0;
+  width: 400px;
+  height: 300px;
+}

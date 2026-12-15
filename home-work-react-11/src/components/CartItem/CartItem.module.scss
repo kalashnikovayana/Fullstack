@@ -1,0 +1,20 @@
+@use '../../styles/variables' as *;
+
+.image {
+  width: 64px;
+  height: 64px;
+  margin-right: 16px;
+  color: var(--color-brown);
+  background-color: var(--color-light);
+}
+
+.title {
+  @include small-caps(14px);
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 24px;
+}
