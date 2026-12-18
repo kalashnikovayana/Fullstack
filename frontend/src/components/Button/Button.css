@@ -1,0 +1,49 @@
+/* ---------- Кнопки ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  border: 1.5px solid var(--green);
+  background: var(--surface);
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn--primary {
+  border: 0;
+  border-radius: 12px;
+  background: var(--green);
+  color: #ffffff;
+  font-size: 16px;
+}
+a.btn--primary:hover {
+  color: #ffffff;
+}
+.btn--soft {
+  border-color: var(--green-soft);
+  background: var(--green-soft);
+}
+.btn--neutral {
+  border-color: var(--border-input);
+  color: var(--text);
+}
+.btn--icon {
+  width: 44px;
+  padding: 0;
+  border-color: var(--border);
+  color: var(--muted);
+}
+.btn--link {
+  height: auto;
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: var(--green);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;

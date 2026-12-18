@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Полиця — пошук книг</title>
+  <link rel="preload" href="fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="4" height="16" rx="1" />
+          <rect x="9" y="4" width="4" height="16" rx="1" />
+          <path d="M15.2 5.6l3.6-1 3.4 14.6-3.6 1z" />
+        </svg>
+        <span class="logo__text">Полиця</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html" aria-current="page">Пошук</a>
+        <a href="shelf.html">Моя полиця</a>
+        <a href="profile.html">Профіль</a>
+      </nav>
+      <div class="user-menu">
+        <a href="login.html" class="user-menu__logout">Вийти</a>
+        <a href="profile.html" class="avatar" aria-label="Профіль Олени Мельник">ОМ</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="container hero">
+      <h1 class="hero__title">Знайдіть наступну книгу</h1>
+      <p class="hero__lead">Шукайте серед мільйонів видань з Open Library і додавайте їх на свою полицю.</p>
+      <form class="search-form" role="search" data-demo-form>
+        <label for="q" class="label">Назва, автор або ISBN</label>
+        <div class="search-form__row">
+          <div class="search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+            <input id="q" name="q" type="search" value="Жадан">
+          </div>
+          <button type="submit" class="btn btn--primary">Шукати</button>
+        </div>
+      </form>
+      <div class="chips" role="group" aria-label="Жанр" data-single-select>
+        <button type="button" class="chip" aria-pressed="true">Усі</button>
+        <button type="button" class="chip" aria-pressed="false">Художня</button>
+        <button type="button" class="chip" aria-pressed="false">Нон-фікшн</button>
+        <button type="button" class="chip" aria-pressed="false">Програмування</button>
+        <button type="button" class="chip" aria-pressed="false">Поезія</button>
+      </div>
+    </section>
+
+    <section class="container results">
+      <div class="results__head">
+        <h2 class="results__title">Результати для «Жадан»</h2>
+        <p class="results__meta">Знайдено 6 видань · джерело: Open Library</p>
+      </div>
+      <div class="book-grid">
+        <article class="book-card">
+          <a href="book.html" class="book-card__cover-link" aria-label="Відкрити книгу Інтернат">
+            <div class="cover" style="--cover-bg: #2E4A62; --cover-fg: #FFFFFF">
+              <span class="cover__title">Інтернат</span>
+              <span class="cover__author">Сергій Жадан</span>
+            </div>
+          </a>
+          <div class="book-card__info">
+            <a href="book.html" class="book-card__title">Інтернат</a>
+            <span class="book-card__meta">Сергій Жадан · 2017</span>
+          </div>
+          <button type="button" class="btn" aria-pressed="true" data-toggle>
+            <span class="when-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg> На полиці</span>
+            <span class="when-not-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg> На полицю</span>
+          </button>
+        </article>
+        <article class="book-card">
+          <a href="book.html" class="book-card__cover-link" aria-label="Відкрити книгу Ворошиловград">
+            <div class="cover" style="--cover-bg: #8C3B2E; --cover-fg: #FFFFFF">
+              <span class="cover__title">Ворошиловград</span>
+              <span class="cover__author">Сергій Жадан</span>
+            </div>
+          </a>
+          <div class="book-card__info">
+            <a href="book.html" class="book-card__title">Ворошиловград</a>
+            <span class="book-card__meta">Сергій Жадан · 2010</span>
+          </div>
+          <button type="button" class="btn" aria-pressed="false" data-toggle>
+            <span class="when-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg> На полиці</span>
+            <span class="when-not-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg> На полицю</span>
+          </button>
+        </article>
+        <article class="book-card">
+          <a href="book.html" class="book-card__cover-link" aria-label="Відкрити книгу Месопотамія">
+            <div class="cover" style="--cover-bg: #3F5E3A; --cover-fg: #FFFFFF">
+              <span class="cover__title">Месопотамія</span>
+              <span class="cover__author">Сергій Жадан</span>
+            </div>
+          </a>
+          <div class="book-card__info">
+            <a href="book.html" class="book-card__title">Месопотамія</a>
+            <span class="book-card__meta">Сергій Жадан · 2014</span>
+          </div>
+          <button type="button" class="btn" aria-pressed="false" data-toggle>
+            <span class="when-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg> На полиці</span>
+            <span class="when-not-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg> На полицю</span>
+          </button>
+        </article>
+        <article class="book-card">
+          <a href="book.html" class="book-card__cover-link" aria-label="Відкрити книгу Депеш Мод">
+            <div class="cover" style="--cover-bg: #E3B448; --cover-fg: #1B1F24">
+              <span class="cover__title">Депеш Мод</span>
+              <span class="cover__author">Сергій Жадан</span>
+            </div>
+          </a>
+          <div class="book-card__info">
+            <a href="book.html" class="book-card__title">Депеш Мод</a>
+            <span class="book-card__meta">Сергій Жадан · 2004</span>
+          </div>
+          <button type="button" class="btn" aria-pressed="false" data-toggle>
+            <span class="when-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg> На полиці</span>
+            <span class="when-not-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg> На полицю</span>
+          </button>
+        </article>
+        <article class="book-card">
+          <a href="book.html" class="book-card__cover-link" aria-label="Відкрити книгу Anarchy in the UKR">
+            <div class="cover" style="--cover-bg: #1E1E24; --cover-fg: #FFFFFF">
+              <span class="cover__title">Anarchy in the UKR</span>
+              <span class="cover__author">Сергій Жадан</span>
+            </div>
+          </a>
+          <div class="book-card__info">
+            <a href="book.html" class="book-card__title">Anarchy in the UKR</a>
+            <span class="book-card__meta">Сергій Жадан · 2005</span>
+          </div>
+          <button type="button" class="btn" aria-pressed="false" data-toggle>
+            <span class="when-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg> На полиці</span>
+            <span class="when-not-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg> На полицю</span>
+          </button>
+        </article>
+        <article class="book-card">
+          <a href="book.html" class="book-card__cover-link" aria-label="Відкрити книгу Гімн демократичної молоді">
+            <div class="cover" style="--cover-bg: #5B4A7A; --cover-fg: #FFFFFF">
+              <span class="cover__title">Гімн демократичної молоді</span>
+              <span class="cover__author">Сергій Жадан</span>
+            </div>
+          </a>
+          <div class="book-card__info">
+            <a href="book.html" class="book-card__title">Гімн демократичної молоді</a>
+            <span class="book-card__meta">Сергій Жадан · 2006</span>
+          </div>
+          <button type="button" class="btn" aria-pressed="false" data-toggle>
+            <span class="when-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg> На полиці</span>
+            <span class="when-not-added"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg> На полицю</span>
+          </button>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

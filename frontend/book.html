@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Полиця — Місто, Валер'ян Підмогильний</title>
+  <link rel="preload" href="fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="4" height="16" rx="1"/><rect x="9" y="4" width="4" height="16" rx="1"/><path d="M15.2 5.6l3.6-1 3.4 14.6-3.6 1z"/></svg>
+        <span class="logo__text">Полиця</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Пошук</a>
+        <a href="shelf.html">Моя полиця</a>
+        <a href="profile.html">Профіль</a>
+      </nav>
+      <div class="user-menu">
+        <a href="login.html" class="user-menu__logout">Вийти</a>
+        <a href="profile.html" class="avatar" aria-label="Профіль Олени Мельник">ОМ</a>
+      </div>
+    </div>
+  </header>
+  <main class="container page page--book">
+    <a href="index.html" class="back-link">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      До результатів пошуку
+    </a>
+
+    <div class="book-hero">
+      <div class="cover cover--lg" style="--cover-bg: #26343F; --cover-fg: #F3E9D2">
+        <span class="cover__title">Місто</span>
+        <span class="cover__author">Валер'ян Підмогильний</span>
+      </div>
+      <div class="book-hero__body">
+        <span class="eyebrow">Роман · 1928</span>
+        <div class="stack" style="gap: 6px">
+          <h1 class="book-hero__title">Місто</h1>
+          <a href="index.html" class="book-hero__author">Валер'ян Підмогильний</a>
+        </div>
+        <div class="rating">
+          <div class="stars" role="img" aria-label="Середня оцінка 4,6 з 5"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+          <span class="rating__value">4,6</span>
+          <span class="rating__meta">· 128 оцінок · 3 відгуки</span>
+        </div>
+        <div class="book-status">
+          <span id="status-label" class="label">Статус на моїй полиці</span>
+          <div class="segmented" role="group" aria-labelledby="status-label" data-single-select>
+              <button type="button" aria-pressed="true">Хочу прочитати</button>
+              <button type="button" aria-pressed="false">Читаю</button>
+              <button type="button" aria-pressed="false">Прочитав</button>
+          </div>
+        </div>
+        <h2 class="section-title">Про книгу</h2>
+        <p class="prose">Степан Радченко, юнак із села, приїжджає до Києва 1920-х, щоб вчитися й «підкорити» місто. Крок за кроком він здобуває успіх, кохання і визнання — та дедалі менше впізнає себе. Один із перших українських урбаністичних романів і класика модернізму.</p>
+        <div class="tags">
+          <span class="tag">Українська класика</span>
+          <span class="tag">Модернізм</span>
+          <span class="tag">Київ 1920-х</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="reviews">
+      <h2 class="reviews__title">Відгуки читачів</h2>
+      <div class="reviews__layout">
+        <form class="card review-form" data-demo-form>
+          <h3 class="card__title">Ваш відгук</h3>
+          <div class="field">
+            <span id="rate-label" class="label">Оцінка</span>
+            <div class="rate-input stars" role="group" aria-labelledby="rate-label" data-rate>
+              <button type="button" aria-label="1 з 5" aria-pressed="false"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></button>
+              <button type="button" aria-label="2 з 5" aria-pressed="false"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></button>
+              <button type="button" aria-label="3 з 5" aria-pressed="false"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></button>
+              <button type="button" aria-label="4 з 5" aria-pressed="false"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></button>
+              <button type="button" aria-label="5 з 5" aria-pressed="false"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="review" class="label">Текст відгуку</label>
+            <textarea id="review" class="textarea" rows="5" placeholder="Що вас зачепило в цій книзі?"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Опублікувати</button>
+        </form>
+        <div class="review-list">
+          <article class="card review">
+            <div class="review__head">
+              <div class="avatar" aria-hidden="true" style="background: #2E4A62">АК</div>
+              <div class="review__who">
+                <span class="review__name">Андрій Коваль</span>
+                <span class="review__date">12 листопада 2026</span>
+              </div>
+              <div class="stars" role="img" aria-label="Оцінка 5 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+            </div>
+            <p class="review__text">Читав у школі «бо треба», а зараз перечитав і не міг відірватися. Київ 1920-х живий, а Степан дратує саме тому, що в ньому впізнаєш себе.</p>
+          </article>
+          <article class="card review">
+            <div class="review__head">
+              <div class="avatar" aria-hidden="true" style="background: #3F5E3A">МЛ</div>
+              <div class="review__who">
+                <span class="review__name">Марта Лисенко</span>
+                <span class="review__date">3 жовтня 2026</span>
+              </div>
+              <div class="stars" role="img" aria-label="Оцінка 4 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+            </div>
+            <p class="review__text">Дуже сучасна за відчуттям книга про амбіції й ціну успіху. Середина трохи затягнута, але фінал вартий того.</p>
+          </article>
+          <article class="card review">
+            <div class="review__head">
+              <div class="avatar" aria-hidden="true" style="background: #5B4A7A">ІТ</div>
+              <div class="review__who">
+                <span class="review__name">Ігор Ткач</span>
+                <span class="review__date">21 вересня 2026</span>
+              </div>
+              <div class="stars" role="img" aria-label="Оцінка 5 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+            </div>
+            <p class="review__text">Психологічний роман, який легко читається. Раджу тим, хто думає, що українська класика — це нудно.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

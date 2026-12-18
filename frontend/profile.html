@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Полиця — профіль</title>
+  <link rel="preload" href="fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="4" height="16" rx="1"/><rect x="9" y="4" width="4" height="16" rx="1"/><path d="M15.2 5.6l3.6-1 3.4 14.6-3.6 1z"/></svg>
+        <span class="logo__text">Полиця</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Пошук</a>
+        <a href="shelf.html">Моя полиця</a>
+        <a href="profile.html" aria-current="page">Профіль</a>
+      </nav>
+      <div class="user-menu">
+        <a href="login.html" class="user-menu__logout">Вийти</a>
+        <a href="profile.html" class="avatar" aria-label="Профіль Олени Мельник">ОМ</a>
+      </div>
+    </div>
+  </header>
+  <main class="container page page--profile">
+    <div class="profile-head">
+      <div class="avatar avatar--lg" aria-hidden="true">ОМ</div>
+      <div class="profile-head__info">
+        <h1 class="profile-head__name">Олена Мельник</h1>
+        <p class="profile-head__meta">@olena.reads · читає з березня 2025</p>
+      </div>
+      <button type="button" class="btn btn--neutral">Редагувати профіль</button>
+    </div>
+
+    <div class="stat-grid">
+      <div class="card stat">
+        <span class="stat__label">Прочитано у 2026</span>
+        <span class="stat__value">14 книг</span>
+      </div>
+      <div class="card stat">
+        <span class="stat__label">Зараз читаю</span>
+        <span class="stat__value">2 книги</span>
+      </div>
+      <div class="card stat">
+        <span class="stat__label">Середня оцінка</span>
+        <span class="stat__value">4,3</span>
+      </div>
+      <div class="card stat">
+        <span class="stat__label">Написано відгуків</span>
+        <span class="stat__value">9</span>
+      </div>
+    </div>
+
+    <div class="profile-panels">
+      <section class="card chart-card">
+        <h2 class="card__title">Книги за місяцями, 2026</h2>
+        <div class="bar-chart" role="img" aria-label="Прочитані книги за місяцями 2026: січень 1, лютий 2, березень 1, квітень 0, травень 2, червень 1, липень 2, серпень 1, вересень 1, жовтень 2, листопад 0, грудень 1">
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">1</span>
+            <div class="bar-chart__bar" style="--n: 1"></div>
+            <span class="bar-chart__label">Січ</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">2</span>
+            <div class="bar-chart__bar" style="--n: 2"></div>
+            <span class="bar-chart__label">Лют</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">1</span>
+            <div class="bar-chart__bar" style="--n: 1"></div>
+            <span class="bar-chart__label">Бер</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">0</span>
+            <div class="bar-chart__bar bar-chart__bar--empty" style="--n: 0"></div>
+            <span class="bar-chart__label">Кві</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">2</span>
+            <div class="bar-chart__bar" style="--n: 2"></div>
+            <span class="bar-chart__label">Тра</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">1</span>
+            <div class="bar-chart__bar" style="--n: 1"></div>
+            <span class="bar-chart__label">Чер</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">2</span>
+            <div class="bar-chart__bar" style="--n: 2"></div>
+            <span class="bar-chart__label">Лип</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">1</span>
+            <div class="bar-chart__bar" style="--n: 1"></div>
+            <span class="bar-chart__label">Сер</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">1</span>
+            <div class="bar-chart__bar" style="--n: 1"></div>
+            <span class="bar-chart__label">Вер</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">2</span>
+            <div class="bar-chart__bar" style="--n: 2"></div>
+            <span class="bar-chart__label">Жов</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">0</span>
+            <div class="bar-chart__bar bar-chart__bar--empty" style="--n: 0"></div>
+            <span class="bar-chart__label">Лис</span>
+          </div>
+          <div class="bar-chart__col">
+            <span class="bar-chart__value">1</span>
+            <div class="bar-chart__bar bar-chart__bar--current" style="--n: 1"></div>
+            <span class="bar-chart__label">Гру</span>
+          </div>
+        </div>
+      </section>
+      <section class="card genres-card">
+        <h2 class="card__title">Улюблені жанри</h2>
+        <div class="genre">
+          <div class="genre__row"><span class="genre__name">Художня література</span><span class="genre__count">8</span></div>
+          <div class="progress" aria-hidden="true"><div class="progress__bar" style="--value: 100%"></div></div>
+        </div>
+        <div class="genre">
+          <div class="genre__row"><span class="genre__name">Нон-фікшн</span><span class="genre__count">4</span></div>
+          <div class="progress" aria-hidden="true"><div class="progress__bar" style="--value: 50%"></div></div>
+        </div>
+        <div class="genre">
+          <div class="genre__row"><span class="genre__name">Програмування</span><span class="genre__count">2</span></div>
+          <div class="progress" aria-hidden="true"><div class="progress__bar" style="--value: 25%"></div></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Полиця — моя полиця</title>
+  <link rel="preload" href="fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="4" height="16" rx="1"/><rect x="9" y="4" width="4" height="16" rx="1"/><path d="M15.2 5.6l3.6-1 3.4 14.6-3.6 1z"/></svg>
+        <span class="logo__text">Полиця</span>
+      </a>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Пошук</a>
+        <a href="shelf.html" aria-current="page">Моя полиця</a>
+        <a href="profile.html">Профіль</a>
+      </nav>
+      <div class="user-menu">
+        <a href="login.html" class="user-menu__logout">Вийти</a>
+        <a href="profile.html" class="avatar" aria-label="Профіль Олени Мельник">ОМ</a>
+      </div>
+    </div>
+  </header>
+  <main class="container page page--shelf">
+    <div class="page-head">
+      <h1 class="page-head__title">Моя полиця</h1>
+      <p class="page-head__meta">20 книг · оновлено сьогодні</p>
+    </div>
+    <div class="two-col">
+      <div class="two-col__main">
+        <div class="tabs" role="tablist" aria-label="Статус книг">
+          <button type="button" role="tab" id="tab-reading" aria-controls="panel-reading" aria-selected="true">Читаю <span class="badge">2</span></button>
+          <button type="button" role="tab" id="tab-want" aria-controls="panel-want" aria-selected="false" tabindex="-1">Хочу прочитати <span class="badge">4</span></button>
+          <button type="button" role="tab" id="tab-read" aria-controls="panel-read" aria-selected="false" tabindex="-1">Прочитано <span class="badge">14</span></button>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-reading" aria-labelledby="tab-reading">
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #7A2E3B; --cover-fg: #FFFFFF">Felix Austria</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Felix Austria</a>
+              <span class="shelf-item__author">Софія Андрухович</span>
+              <div class="shelf-item__progress">
+                <div class="progress progress--sm" role="progressbar" aria-label="Прогрес читання" aria-valuemin="0" aria-valuemax="100" aria-valuenow="64">
+                  <div class="progress__bar" style="--value: 64%"></div>
+                </div>
+                <span class="shelf-item__pct">64%</span>
+              </div>
+              <span class="shelf-item__meta">Почато 20 листопада</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Оновити прогрес</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #2E4A62; --cover-fg: #FFFFFF">Чистий код</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Чистий код</a>
+              <span class="shelf-item__author">Роберт Мартін</span>
+              <div class="shelf-item__progress">
+                <div class="progress progress--sm" role="progressbar" aria-label="Прогрес читання" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30">
+                  <div class="progress__bar" style="--value: 30%"></div>
+                </div>
+                <span class="shelf-item__pct">30%</span>
+              </div>
+              <span class="shelf-item__meta">Почато 1 грудня</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Оновити прогрес</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-want" aria-labelledby="tab-want" hidden>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #3F5E3A; --cover-fg: #FFFFFF">Тигролови</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Тигролови</a>
+              <span class="shelf-item__author">Іван Багряний</span>
+              <span class="shelf-item__meta">Додано 10 грудня</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Почати читати</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #E3B448; --cover-fg: #1B1F24">Дюна</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Дюна</a>
+              <span class="shelf-item__author">Френк Герберт</span>
+              <span class="shelf-item__meta">Додано 28 листопада</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Почати читати</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #8C3B2E; --cover-fg: #FFFFFF">Ворошиловград</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Ворошиловград</a>
+              <span class="shelf-item__author">Сергій Жадан</span>
+              <span class="shelf-item__meta">Додано 15 листопада</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Почати читати</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #1E1E24; --cover-fg: #FFFFFF">Прагматичний програміст</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Прагматичний програміст</a>
+              <span class="shelf-item__author">Девід Томас, Ендрю Гант</span>
+              <span class="shelf-item__meta">Додано 2 листопада</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Почати читати</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+        </div>
+        <div class="tab-panel" role="tabpanel" id="panel-read" aria-labelledby="tab-read" hidden>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #26343F; --cover-fg: #F3E9D2">Місто</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Місто</a>
+              <span class="shelf-item__author">Валер'ян Підмогильний</span>
+              <div class="stars" role="img" aria-label="Моя оцінка 5 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+              <span class="shelf-item__meta">Прочитано 2 грудня</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Написати відгук</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #2E4A62; --cover-fg: #FFFFFF">Інтернат</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Інтернат</a>
+              <span class="shelf-item__author">Сергій Жадан</span>
+              <div class="stars" role="img" aria-label="Моя оцінка 4 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+              <span class="shelf-item__meta">Прочитано 14 жовтня</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Написати відгук</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #5B4A7A; --cover-fg: #FFFFFF">1984</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">1984</a>
+              <span class="shelf-item__author">Джордж Орвелл</span>
+              <div class="stars" role="img" aria-label="Моя оцінка 5 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+              <span class="shelf-item__meta">Прочитано 30 серпня</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Написати відгук</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <article class="shelf-item">
+            <div class="cover cover--sm" aria-hidden="true" style="--cover-bg: #A8442E; --cover-fg: #FFFFFF">Солодка Даруся</div>
+            <div class="shelf-item__body">
+              <a href="book.html" class="shelf-item__title">Солодка Даруся</a>
+              <span class="shelf-item__author">Марія Матіос</span>
+              <div class="stars" role="img" aria-label="Моя оцінка 4 з 5"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" class="on"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg></div>
+              <span class="shelf-item__meta">Прочитано 19 липня</span>
+            </div>
+            <div class="shelf-item__actions">
+              <button type="button" class="btn">Написати відгук</button>
+              <button type="button" class="btn btn--icon" aria-label="Прибрати з полиці"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></button>
+            </div>
+          </article>
+          <button type="button" class="btn btn--link show-all">Показати всі 14 прочитаних</button>
+        </div>
+      </div>
+      <aside class="two-col__side">
+        <section class="goal-card">
+          <h2 class="goal-card__title">Ціль на 2026 рік</h2>
+          <p class="goal-card__value">14 з 24 книг</p>
+          <div class="progress" role="progressbar" aria-label="Виконання річної цілі" aria-valuemin="0" aria-valuemax="24" aria-valuenow="14">
+            <div class="progress__bar" style="--value: 58%"></div>
+          </div>
+          <p class="goal-card__text">Залишилось 10 книг до кінця року.</p>
+          <a href="profile.html">Уся статистика</a>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

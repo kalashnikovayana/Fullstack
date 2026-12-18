@@ -1,0 +1,322 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+img {
+    width: 100%;
+}
+
+/* ---------- Токени ---------- */
+:root {
+  --green: #1f5c4a;
+  --green-dark: #15443a;
+  --green-soft: #e6efea;
+  --bg: #f4f2ee;
+  --surface: #ffffff;
+  --text: #1b1f24;
+  --text-body: #33383f;
+  --text-nav: #4a4f57;
+  --muted: #5a6069;
+  --border: #e2ddd3;
+  --border-input: #cfc8bb;
+  --track: #e9e5dd;
+  --gold: #c98a12;
+  --star-off: #d8d2c6;
+  --yellow: #f3c969;
+  --avatar: #8c3b2e;
+  --focus-ring: 0 0 0 3px rgba(31, 92, 74, 0.2);
+  --raise: 0 1px 3px rgba(27, 31, 36, 0.15);
+
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: Literata, Georgia, serif;
+}
+
+/* ---------- Шрифти (variable woff2, кирилиця + латиниця) ---------- */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/inter-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/inter-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("/fonts/literata-cyrillic.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("/fonts/literata-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- База ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: var(--green);
+}
+a:hover {
+  color: var(--green-dark);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+input,
+textarea {
+  font: inherit;
+  color: var(--text);
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+.muted {
+  color: var(--muted);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ---------- Поля форм ---------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.field__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border: 1.5px solid var(--border-input);
+  border-radius: 12px;
+  font-size: 16px;
+}
+.input {
+  height: 48px;
+  padding: 0 14px;
+}
+.textarea {
+  height: 140px;
+  padding: 12px 14px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--green);
+  box-shadow: var(--focus-ring);
+}
+
+/* ---------- Картки, теги, прогрес, зірки ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+}
+.card__title {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.tag {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 14px;
+}
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--track);
+  overflow: hidden;
+}
+.progress__bar {
+  width: var(--value, 0%);
+  height: 100%;
+  background: var(--green);
+  border-radius: 999px;
+}
+.progress--sm {
+  flex: 1;
+  height: 8px;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+.stars svg {
+  fill: var(--star-off);
+}
+.stars svg.on {
+  fill: var(--gold);
+}
+
+/* Обкладинка книги. Кольори задаються через --cover-bg / --cover-fg */
+.cover {
+  aspect-ratio: 2 / 3;
+  border-radius: 3px 8px 8px 3px;
+  background: var(--cover-bg, #2e4a62);
+  color: var(--cover-fg, #ffffff);
+  box-shadow: inset 7px 0 0 rgba(0, 0, 0, 0.18),
+    0 6px 14px rgba(27, 31, 36, 0.12);
+  padding: 16px 14px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.cover__title {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+.cover__author {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.cover--lg {
+  flex: 0 0 280px;
+  border-radius: 4px 12px 12px 4px;
+  box-shadow: inset 10px 0 0 rgba(0, 0, 0, 0.22),
+    0 14px 30px rgba(27, 31, 36, 0.18);
+  padding: 32px 26px 28px 36px;
+}
+.cover--lg .cover__title {
+  font-size: 40px;
+  line-height: 1.1;
+}
+.cover--lg .cover__author {
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+.cover--sm {
+  flex: 0 0 72px;
+  height: 108px;
+  border-radius: 2px 6px 6px 2px;
+  box-shadow: inset 5px 0 0 rgba(0, 0, 0, 0.18);
+  padding: 10px 8px 10px 12px;
+  font-family: var(--font-serif);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow: hidden;
+  display: block;
+}
+
